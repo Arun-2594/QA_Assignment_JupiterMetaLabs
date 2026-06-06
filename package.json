@@ -1,0 +1,20 @@
+{
+  "name": "hercules-automation",
+  "version": "1.0.0",
+  "description": "Automation testing suite for Hercules Works using Playwright + TypeScript (POM)",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:home": "npx playwright test tests/home.spec.ts",
+    "test:survey": "npx playwright test tests/survey.spec.ts",
+    "test:pricing": "npx playwright test tests/pricing.spec.ts",
+    "test:payments": "npx playwright test tests/payments.spec.ts",
+    "test:settings": "npx playwright test tests/settings.spec.ts",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
